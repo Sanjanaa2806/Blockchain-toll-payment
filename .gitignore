@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Backend secrets
+backend/.env
+
+# Node / Hardhat
+hardhat/node_modules/
+hardhat/cache/
+hardhat/artifacts/
+
+# pnpm
+hardhat/pnpm-lock.yaml
+
+# OS
+.DS_Store
+Thumbs.db
