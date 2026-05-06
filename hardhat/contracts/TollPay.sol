@@ -71,7 +71,8 @@ contract TollPay {
         _registerBooth(13330200, 77101400, 8 * 10**18,  "NH-275 Toll Plaza - Bengaluru-Mysore"); // Booth #1
         _registerBooth(13434200, 77069800, 7 * 10**18,  "NH-4 Toll Plaza - Bengaluru-Tumkur");// Booth #2  
         _registerBooth(13330200, 77101400, 12 * 10**18, "NH-48 Toll Plaza - Bengaluru-Chennai");    // Booth #3
-    }
+        _registerBooth(13330201,77101401, 6 * 10**18 , "NH-48 Toll Plaza - Bengaluru-Pune");
+          }
 
     /**
      * @dev Register a new toll booth (only authority)
